@@ -1,2 +1,6 @@
 # TEXT-ON-IMAGE
 ADDING THE TEXT ON A IMAGE
+INSTALL pip install Pillow openpyxl
+pip install Pillow
+
+THEN CHANGE THE FILE NAME.XLS
